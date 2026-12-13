@@ -1,6 +1,6 @@
 cask "ottermac" do
-  version "1.2.0"
-  sha256 "e05354c6af95fc04ebcbb004f552445ecceb9bdc12ca2b160cd2fe1fa7d6c101"
+  version "1.2.1"
+  sha256 "cdcf1d884f288717406d17653f8273ec91cd9999b310bfada3d2ecc839aa77ba"
 
   url "https://ottermac.com/releases/OtterMac-#{version}.dmg"
   name "OtterMac"
@@ -20,6 +20,7 @@ cask "ottermac" do
   app "OtterMac.app"
 
   zap trash: [
+    "~/Library/Application Support/OtterMac",
     "~/Library/Application Support/OtterSwitch",
     "~/Library/Caches/com.hypertrophy.otterswitch",
     "~/Library/Preferences/com.hypertrophy.otterswitch.plist",
