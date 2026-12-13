@@ -1,15 +1,15 @@
 # Not Too Sweet Labs Homebrew Tap
 
-Official Homebrew Cask tap for macOS apps built by [Not Too Sweet Labs](https://otterkit.nottoosweetlabs.com).
+Official Homebrew Cask tap for macOS apps built by [Not Too Sweet Labs](https://ottermac.com).
 
-## Install OtterKit
+## Install OtterMac
 
 ```bash
-brew install --cask nottoosweetlabs/tap/otterkit
+brew install --cask nottoosweetlabs/tap/ottermac
 ```
 
-## Upgrade OtterKit
+## Upgrade OtterMac
 
 ```bash
-brew upgrade --cask otterkit
+brew upgrade --cask ottermac
 ```
