@@ -1,10 +1,10 @@
 cask "ottermac" do
-  version "1.3.0"
-  sha256 "7fc18a080bab462a77cef1d166acf691ee8486096658ec5c6ccfceb880aa4381"
+  version "1.4.0"
+  sha256 "0c90df450cc630fac3ac8cb1902fefbd982ca7aa7676d2f5b398b45ff3486739"
 
   url "https://ottermac.com/releases/OtterMac-#{version}.dmg"
   name "OtterMac"
-  desc "14 native macOS utilities in one 15 MB Apple Silicon Swift app"
+  desc "Essential Mac utilities in one lightweight native app"
   homepage "https://ottermac.com/"
 
   livecheck do
