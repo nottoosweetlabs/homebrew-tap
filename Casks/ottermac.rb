@@ -1,6 +1,6 @@
 cask "ottermac" do
-  version "1.4.19"
-  sha256 "517beca47e98c410df3c30829e53f9e2140be08d3a35f884137fcd82b2e505e5"
+  version "1.4.20"
+  sha256 "b8c061fb1491c6e7d0c1348702ed3e33f80c56401012b87e004ac1ac55fc04cc"
 
   url "https://ottermac.com/releases/OtterMac-#{version}.dmg"
   name "OtterMac"
